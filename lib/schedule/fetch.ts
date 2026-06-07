@@ -2,7 +2,7 @@ import { parseScheduleCsv } from "@/lib/schedule/parser"
 import type { ScheduleFetchResult } from "@/lib/types/schedule"
 
 const DEFAULT_CSV_URL =
-  "https://docs.google.com/spreadsheets/d/1P--wtuvsTjwTc4ry_fk7GSQmgqqXL9QSUF0ZHNBtw24/export?format=csv&gid=0"
+  "https://docs.google.com/spreadsheets/d/1STc5Kzl3CJEFw-GbC78Sial3zCDKWJGbw3yVyOyF_O4/export?format=csv&gid=0"
 
 export async function fetchScheduleEvents(): Promise<ScheduleFetchResult> {
   const csvUrl = process.env.SCHEDULE_CSV_URL ?? DEFAULT_CSV_URL
